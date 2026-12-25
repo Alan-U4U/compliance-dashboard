@@ -27,7 +27,7 @@ export async function POST(req: Request) {
         workerName,
         certName,
         expirationDate,
-        adminEmail: process.env.MANAGER_EMAIL || 'kweklen3321@gmail.com', 
+        adminEmail: process.env.MANAGER_EMAIL || 'example@gmail.com', 
       })
     }
 
